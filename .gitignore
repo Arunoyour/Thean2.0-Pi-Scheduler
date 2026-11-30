@@ -1,5 +1,9 @@
 __pycache__/
 *.pyc
+exporter/bin/
+exporter/obj/
+*.sql.gz
+*.partial
 .env
 logs/
 state/

@@ -1,0 +1,12 @@
+[Unit]
+Description=CoCo SQL backup at 01:00 IST
+
+[Timer]
+OnCalendar=*-*-* 01:00:00 Asia/Kolkata
+Persistent=true
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=coco-sql-backup.service
+
+[Install]
+WantedBy=timers.target
